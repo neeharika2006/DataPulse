@@ -1,0 +1,10 @@
+order_id,customer,product,quantity,unit_price,status
+ORD001,Ananya,Laptop,1,55000,paid
+ORD002,Rahul,Mouse,2,500,pending
+ORD003,Priya,Keyboard,1,1500,paid
+ORD004,Arjun,Monitor,2,12000,paid
+ORD005,Sneha,Headphones,1,2500,pending
+ORD006,Kiran,Tablet,1,18000,paid
+ORD007,Varun,Mouse,0,500,paid
+ORD008,Meera,Keyboard,1,1500,unknown
+ORD001,Ananya,Laptop,1,55000,paid
